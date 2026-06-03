@@ -1,0 +1,4 @@
+.idea/
+_pycache__/
+*.pyc
+customer_accounts.json
